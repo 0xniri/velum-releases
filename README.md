@@ -2,7 +2,7 @@
 
 Sakin, gizlilik odaklı ve baştan aşağı kişiselleştirilebilir bir tarayıcı. *A calm, private browser you can shape to your liking.*
 
-**[En yeni sürümü indir / Download the latest version](https://github.com/vam0laa/velum-releases/releases/latest)** (Windows 10/11, 64 bit)
+**[En yeni sürümü indir / Download the latest version](https://github.com/0xniri/velum-releases/releases/latest)** (Windows 10/11, 64 bit)
 
 > **Beta:** hata görebilirsin. *This is a beta; expect rough edges.*
 
